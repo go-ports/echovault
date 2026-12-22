@@ -153,7 +153,7 @@ func TestResultsToMaps_HappyPath(t *testing.T) {
 		c.Assert(m["category"], qt.Equals, "decision")
 		c.Assert(m["project"], qt.Equals, "myproject")
 		c.Assert(m["source"], qt.Equals, "claude")
-		c.Assert(m["has_details"], qt.Equals, true)
+		c.Assert(m["has_details"], qt.IsTrue)
 		c.Assert(m["score"], qt.Equals, 0.85)
 	})
 }
