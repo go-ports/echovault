@@ -2,7 +2,7 @@ version: "2"
 
 run:
   concurrency: 8
-  go: "1.26.2"
+  go: "1.26.12"
 
 linters:
   default: none
